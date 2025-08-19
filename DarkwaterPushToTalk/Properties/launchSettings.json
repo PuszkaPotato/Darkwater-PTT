@@ -1,0 +1,13 @@
+{
+  "profiles": {
+    "DarkwaterPushToTalk": {
+      "commandName": "Project",
+      "workingDirectory": "D:\\SteamLibrary\\steamapps\\common\\Darkwater"
+    },
+    "DarkwaterPTT": {
+      "commandName": "Executable",
+      "executablePath": "D:\\SteamLibrary\\steamapps\\common\\Darkwater\\Darkwater.exe",
+      "workingDirectory": "D:\\SteamLibrary\\steamapps\\common\\Darkwater"
+    }
+  }
+}
