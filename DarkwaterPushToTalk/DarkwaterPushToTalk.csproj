@@ -10,7 +10,7 @@
 
 	<!-- This copies the DLL into BepInEx/plugins after build -->
 	<Target Name="PostBuild" AfterTargets="Build">
-		<Copy SourceFiles="$(OutputPath)$(AssemblyName).dll" DestinationFolder="D:\SteamLibrary\steamapps\common\Darkwater\BepInEx\plugins\DarkwaterMod" />
+		<Copy SourceFiles="$(OutputPath)$(AssemblyName).dll" DestinationFolder="D:\SteamLibrary\steamapps\common\Darkwater\BepInEx\plugins" />
 	</Target>
 	<ItemGroup>
 		<Reference Include="0Harmony">
@@ -25,68 +25,23 @@
 		<Reference Include="BepInEx.Harmony">
 			<HintPath>D:\SteamLibrary\steamapps\common\Darkwater\BepInEx\core\BepInEx.Harmony.dll</HintPath>
 		</Reference>
-		<Reference Include="BepInEx.Preloader">
-			<HintPath>D:\SteamLibrary\steamapps\common\Darkwater\BepInEx\core\BepInEx.Preloader.dll</HintPath>
-		</Reference>
-		<Reference Include="Crest">
-			<HintPath>D:\SteamLibrary\steamapps\common\Darkwater\Darkwater_Data\Managed\publicized_assemblies\Fusion.Common_publicized.dll</HintPath>
-		</Reference>
-		<Reference Include="Fusion.Realtime">
-			<HintPath>D:\SteamLibrary\steamapps\common\Darkwater\Darkwater_Data\Managed\publicized_assemblies\Fusion.Realtime_publicized.dll</HintPath>
-		</Reference>
-		<Reference Include="Fusion.Runtime">
-			<HintPath>D:\SteamLibrary\steamapps\common\Darkwater\Darkwater_Data\Managed\publicized_assemblies\Fusion.Runtime_publicized.dll</HintPath>
-		</Reference>
-		<Reference Include="Fusion.Sockets">
-			<HintPath>D:\SteamLibrary\steamapps\common\Darkwater\Darkwater_Data\Managed\publicized_assemblies\Fusion.Sockets_publicized.dll</HintPath>
-		</Reference>
-		<Reference Include="Fusion.Unity">
-			<HintPath>D:\SteamLibrary\steamapps\common\Darkwater\Darkwater_Data\Managed\publicized_assemblies\Fusion.Unity_publicized.dll</HintPath>
-		</Reference>
-		<Reference Include="Photon3Unity3D">
-			<HintPath>D:\SteamLibrary\steamapps\common\Darkwater\Darkwater_Data\Managed\publicized_assemblies\Photon3Unity3D_publicized.dll</HintPath>
-		</Reference>
-		<Reference Include="PhotonChat">
-			<HintPath>D:\SteamLibrary\steamapps\common\Darkwater\Darkwater_Data\Managed\publicized_assemblies\PhotonChat_publicized.dll</HintPath>
-		</Reference>
-		<Reference Include="PhotonRealtime">
-			<HintPath>D:\SteamLibrary\steamapps\common\Darkwater\Darkwater_Data\Managed\publicized_assemblies\PhotonRealtime_publicized.dll</HintPath>
-		</Reference>
-		<Reference Include="PhotonUnityNetworking.Utilities">
-			<HintPath>D:\SteamLibrary\steamapps\common\Darkwater\Darkwater_Data\Managed\publicized_assemblies\PhotonUnityNetworking.Utilities_publicized.dll</HintPath>
-		</Reference>
-		<Reference Include="PhotonUnityNetworking">
-			<HintPath>D:\SteamLibrary\steamapps\common\Darkwater\Darkwater_Data\Managed\publicized_assemblies\PhotonUnityNetworking_publicized.dll</HintPath>
-		</Reference>
-		<Reference Include="PhotonVoice.API">
-			<HintPath>D:\SteamLibrary\steamapps\common\Darkwater\Darkwater_Data\Managed\publicized_assemblies\PhotonVoice.API_publicized.dll</HintPath>
+		<Reference Include="PhotonVoice">
+			<HintPath>D:\SteamLibrary\steamapps\common\Darkwater\Darkwater_Data\Managed\publicized_assemblies\PhotonVoice_publicized.dll</HintPath>
 		</Reference>
 		<Reference Include="PhotonVoice.Fusion">
 			<HintPath>D:\SteamLibrary\steamapps\common\Darkwater\Darkwater_Data\Managed\publicized_assemblies\PhotonVoice.Fusion_publicized.dll</HintPath>
 		</Reference>
-		<Reference Include="PhotonVoice.PUN">
-			<HintPath>D:\SteamLibrary\steamapps\common\Darkwater\Darkwater_Data\Managed\publicized_assemblies\PhotonVoice.PUN_publicized.dll</HintPath>
-		</Reference>
-		<Reference Include="PhotonVoice">
-			<HintPath>D:\SteamLibrary\steamapps\common\Darkwater\Darkwater_Data\Managed\publicized_assemblies\PhotonVoice_publicized.dll</HintPath>
-		</Reference>
 		<Reference Include="Unity.InputSystem">
-		  <HintPath>D:\SteamLibrary\steamapps\common\Darkwater\Darkwater_Data\Managed\publicized_assemblies\Unity.InputSystem_publicized.dll</HintPath>
-		</Reference>
-		<Reference Include="Unity.TextMeshPro">
-		  <HintPath>D:\SteamLibrary\steamapps\common\Darkwater\Darkwater_Data\Managed\Unity.TextMeshPro.dll</HintPath>
+			<HintPath>D:\SteamLibrary\steamapps\common\Darkwater\Darkwater_Data\Managed\publicized_assemblies\Unity.InputSystem_publicized.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine">
 			<HintPath>D:\SteamLibrary\steamapps\common\Darkwater\Darkwater_Data\Managed\publicized_assemblies\UnityEngine_publicized.dll</HintPath>
 		</Reference>
 		<Reference Include="UnityEngine.CoreModule">
-			<HintPath>D:\SteamLibrary\steamapps\common\Darkwater\Darkwater_Data\Managed\publicized_assemblies\UnityEngine.CoreModule_publicized.dll</HintPath>
+			<HintPath>D:\SteamLibrary\steamapps\common\Darkwater\Darkwater_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
 		</Reference>
-		<Reference Include="UnityEngine.InputModule">
-		  <HintPath>D:\SteamLibrary\steamapps\common\Darkwater\Darkwater_Data\Managed\publicized_assemblies\UnityEngine.InputModule_publicized.dll</HintPath>
-		</Reference>
-		<Reference Include="UnityEngine.UI">
-		  <HintPath>D:\SteamLibrary\steamapps\common\Darkwater\Darkwater_Data\Managed\UnityEngine.UI.dll</HintPath>
+		<Reference Include="Fusion.Runtime">
+			<HintPath>D:\SteamLibrary\steamapps\common\Darkwater\Darkwater_Data\Managed\publicized_assemblies\Fusion.Runtime_publicized.dll</HintPath>
 		</Reference>
 	</ItemGroup>
 	<ItemGroup>

@@ -1,18 +1,11 @@
 ﻿using BepInEx;
-using BepInEx.Configuration; // For config file keybinds
 using BepInEx.Logging;
 using HarmonyLib;
-using Photon.Voice.Unity;
-using System.Text;
-using System.Collections;
-using TMPro; // For TextMeshProUGUI
 using UnityEngine.InputSystem; // For InputAction
-using UnityEngine;
-using JetBrains.Annotations;
 
 namespace DarkwaterPushToTalk
 {
-    [BepInPlugin("eu.puszkapotato.pushToTalk", "Darkwater Push To Talk", "1.0.0")]
+    [BepInPlugin("eu.puszkapotato.darkwater.pushToTalk", "Darkwater Push To Talk", "1.0.0")]
     public class Plugin : BaseUnityPlugin
     {
         internal static ManualLogSource Log;
@@ -20,7 +13,6 @@ namespace DarkwaterPushToTalk
 
         private void Awake()
         {
-            // --- CONFIGURATION SETUP ---
             // Create a config entry for the push-to-talk keybind. Default is V key.
             var pttKey = Config.Bind(
                 "1. General",                       // Config section
